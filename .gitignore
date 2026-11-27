@@ -1,0 +1,8 @@
+# Composer
+/vendor/
+
+# JetBrains
+/.idea/
+
+# Vim
+/**/*.swp

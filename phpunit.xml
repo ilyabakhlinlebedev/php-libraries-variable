@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="vendor/phpunit/phpunit/phpunit.xsd"
+    beStrictAboutChangesToGlobalState="true"
+    beStrictAboutCoversAnnotation="true"
+    beStrictAboutOutputDuringTests="true"
+    beStrictAboutResourceUsageDuringSmallTests="true"
+    beStrictAboutTestsThatDoNotTestAnything="true"
+    beStrictAboutTodoAnnotatedTests="true"
+    bootstrap="vendor/autoload.php">
+    <filter>
+        <whitelist>
+            <directory>source/PHP/</directory>
+        </whitelist>
+    </filter>
+    <logging>
+        <log showUncoveredFiles="true" target="php://stdout" type="coverage-text"/>
+    </logging>
+    <testsuites>
+        <testsuite name="Test Suite">
+            <directory>tests/PHP/</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
